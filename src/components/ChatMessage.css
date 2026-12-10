@@ -1,0 +1,20 @@
+
+.message {
+    padding: 12px 16px;
+    margin: 10px;
+    border-radius: 15px;
+    max-width: 70%;
+    font-size: 15px;
+  }
+  
+  .user {
+    background-color: #d9fdd3;
+    margin-left: auto;
+    text-align: right;
+  }
+  
+  .robot {
+    background-color: #eeeeee;
+    margin-right: auto;
+  }
+  
